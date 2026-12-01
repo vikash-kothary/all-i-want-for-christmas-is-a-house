@@ -21,98 +21,100 @@
 <section id="prd">
 <h2>Product requirements (PRD)</h2>
 <p><img src="../gingerbread.svg" alt="A gingerbread house with all four rewards"></p>
-<p><strong>At a glance:</strong> 1 main persona · 6 user stories · 13 acceptance criteria · 0 outside tests yet</p>
-<p>The text uses ASD-STE100 Simplified Technical English.</p>
+<p><strong>At a glance:</strong> 1 main persona · 7 user stories · 15 acceptance criteria · 0 outside tests
+yet. The text uses ASD-STE100 Simplified Technical English. The reader is a designer.</p>
 <h3>Overview</h3>
 <p>Priya is a renter. She is 29 years old. She is not a real person. She wants to buy a small
-house. She does not know the monthly cost of a mortgage. She does not know if she can pay it
-each month. A lender has no proof that she can pay it.</p>
-<p>Gingerbread House shows the monthly repayment for a house that she selects. Then she puts that
-amount into a pot each month. Her deposit increases. Her house gets decorations. After one year,
-she has a record that a lender can examine.</p>
-<p>The bank in the app is Customer First Bank.</p>
+house. She does not know the monthly cost of a mortgage. A lender has no proof that she can pay.</p>
+<p>Gingerbread House shows the monthly repayment for a house that she selects. She already pays
+rent, so each month she puts the gap between her rent and the repayment into a pot. Her deposit
+increases and her house gets decorations. After one year, she has a record that a lender can
+examine. The bank in the app is Customer First Bank.</p>
 <h3>Scope</h3>
 <ul>
-<li>In scope: three houses, an &quot;About you&quot; form and a plan. The plan shows the loan, the loan to
-value, the monthly repayment and the 4.5 times income check.</li>
-<li>In scope: a saver with Save, Skip, a streak, an advent calendar and four rewards.</li>
-<li>In scope: a deposit goal of 15% and a readiness score with an example rate.</li>
-<li>In scope: the app keeps the progress on the device.</li>
-<li>Out of scope: real money, bank connections, credit checks, accounts, sign-in and real rates.</li>
-<li>All figures are examples. The app tells the user that it does not give advice.</li>
+<li>In scope: three houses, an &quot;About you&quot; form and a plan with the loan, the loan to value, the
+repayment, the rent gap and the 4.5 times income check with the highest price.</li>
+<li>In scope: a saver with Save, Skip, a streak, rewards, a calendar, a deposit date and readiness.</li>
+<li>Out of scope: real money, bank connections, credit checks, sign-in and real rates.</li>
+<li>All figures are examples. The app keeps the progress on the device only.</li>
+</ul>
+<h3>Design rules</h3>
+<ul>
+<li>One decision on each screen. The main button is always in the bar at the bottom of a phone.</li>
+<li>The app must not look like a loan form. Each step shows a picture or a reward.</li>
+<li>Show money as £ with commas. Say &quot;example&quot; or &quot;illustration&quot;. Do not say &quot;offer&quot; or &quot;approved&quot;.</li>
+<li>Use WCAG 2.2 AA: text contrast 4.5:1, tap targets 44 px or more, labels on all fields.</li>
+<li>Context: a phone, one hand, a few minutes in the evening. Users feel hope and worry about money.</li>
 </ul>
 <h3>Assumptions to test</h3>
 <ul>
 <li>A1. A monthly practice payment makes a house purchase feel possible.</li>
 <li>A2. Small, regular rewards make people save for longer than a usual savings account.</li>
-<li>A3. A record of monthly payments is good evidence for a lower rate. Only a lender can make
-this decision. The app shows an example rate only.</li>
+<li>A3. A record of monthly payments is good evidence for a lower rate. Only a lender can decide.</li>
 <li>A4. People enter their data if the form takes less than two minutes.</li>
 </ul>
 <h3>User stories and acceptance criteria</h3>
-<p><strong>US-1. Select a house.</strong> As a renter, I want to select a house that is like my dream house.
-Then the numbers are about my house.</p>
+<p><strong>US-1. Select a house.</strong> As a renter, I want to select a house like my dream house. Then the
+numbers are about my house.</p>
 <ul>
-<li>AC-1.1 Given the app, when I push Find my house, then three houses show. Each house has a
-price and an example deposit. The app selects the little cottage first.</li>
+<li>AC-1.1 Given the app, when I push Find my house, then three houses show, each with a picture,
+a price and an example deposit. The little cottage is selected first.</li>
 </ul>
-<p><strong>US-2. Give my data.</strong> As a renter, I want to enter my deposit, income, term and rate. Then the
-plan is correct for me.</p>
+<p><strong>US-2. Give my data.</strong> As a renter, I want to enter my deposit, income, rent, term and rate.
+Then the plan is correct for me.</p>
 <ul>
-<li>AC-2.1 Given the form, when I change a value, then the plan uses the new value.</li>
-<li>AC-2.2 Given each field, then a hint tells the purpose of the field and a usual value.</li>
+<li>AC-2.1 Given the form, when I change a value, then the repayment below the form changes.</li>
+<li>AC-2.2 Given each field, then a hint tells its purpose and a usual value.</li>
 </ul>
 <p><strong>US-3. See the monthly cost.</strong> As a renter, I want to see my monthly repayment. Then I know the
 real cost.</p>
 <ul>
 <li>AC-3.1 Given a £300,000 house, a £30,000 deposit, 25 years and 5%, when the plan shows, then
-the loan is £270,000. The loan to value is 90%. The repayment is £1,578 each month.</li>
-<li>AC-3.2 Given a plan, then the app tells me if the loan is less than 4.5 times my income.</li>
+the loan is £270,000, the loan to value is 90% and the repayment is £1,578 each month.</li>
+<li>AC-3.2 Given a plan, then it tells me if the loan is less than 4.5 times my income, and it
+shows the highest price that fits.</li>
 </ul>
-<p><strong>US-4. Practise the payment.</strong> As a saver, I want to put the repayment into a pot each month.
-Then my deposit increases and I show that I can pay.</p>
+<p><strong>US-4. Practise the gap.</strong> As a renter, I want to save only the gap between my rent and the
+repayment. Then the practice is possible while I pay rent.</p>
 <ul>
-<li>AC-4.1 Given the saver, when I push Save, then the app adds one month. The pot increases by
-the repayment. The streak increases by one.</li>
-<li>AC-4.2 Given a streak, when I push Skip, then the streak goes to zero. The pot does not change.</li>
-<li>AC-4.3 Given twelve months, then the app stops Save and Skip.</li>
+<li>AC-4.1 Given rent of £1,100 and a repayment of £1,578, then the gap is £478 (£50 at least).</li>
+<li>AC-4.2 Given the saver, when I push Save, then one month is added, the pot increases by the
+gap and the streak increases by one.</li>
+<li>AC-4.3 Given a streak, when I push Skip, then the streak goes to zero. The pot does not change.</li>
+<li>AC-4.4 Given twelve months, then Save and Skip stop.</li>
 </ul>
 <p><strong>US-5. Get rewards.</strong> As a saver, I want rewards. Then I continue to save.</p>
 <ul>
 <li>AC-5.1 Given 1, 3, 6 and 12 months in sequence, then I get lights, snow, a wreath, and a star
 with a tree. Each reward shows on my house.</li>
-<li>AC-5.2 Given the saver, then the app shows the next reward and the months that it needs.</li>
+<li>AC-5.2 Given the saver, then it shows the next reward and the months that it needs.</li>
 </ul>
-<p><strong>US-6. Know when I am ready.</strong> As a saver, I want to see my readiness for a better rate. Then I
-know when to speak to a lender.</p>
+<p><strong>US-6. Know my deposit date.</strong> As a saver, I want to know when I reach my deposit goal.</p>
 <ul>
-<li>AC-6.1 Given months in the pot, then the app shows a readiness score and an example rate. The
-score is the months out of 12. The text says &quot;an illustration, not an offer&quot;.</li>
-<li>AC-6.2 Given a reload on the same device, then the saver opens at the same step.</li>
-<li>AC-6.3 Given the landing page, the PRD or the app, then the other two are one push away.</li>
+<li>AC-6.1 Given the Calendar tab, then it shows a 15% deposit goal and the months to reach it.</li>
+</ul>
+<p><strong>US-7. Know when I am ready.</strong> As a saver, I want to see my readiness for a better rate.</p>
+<ul>
+<li>AC-7.1 Given months in the pot, then the Ready tab shows the months out of 12 and an example
+rate, labelled &quot;an illustration, not an offer&quot;.</li>
+<li>AC-7.2 Given a reload on the same device, then the saver opens at the same step.</li>
+<li>AC-7.3 Given the landing page, the PRD or the app, then the other two are one push away.</li>
 </ul>
 <h3>Definition of done</h3>
 <ul>
-<li>All acceptance criteria pass at 375 px and on a wide screen.</li>
-<li>No screen rating in <code>RATINGS.md</code> decreases.</li>
-<li>The site is one static GitHub Pages site, with no login and no cost.</li>
+<li>All acceptance criteria pass at 375 px and on a wide screen, with no sideways scroll.</li>
+<li>No screen rating in <code>RATINGS.md</code> decreases. The site is static, with no login and no cost.</li>
 </ul>
 <h3>Open questions</h3>
 <ul>
 <li>Q1. Does a lender accept one year of practice payments as evidence? (Tests A3.)</li>
 <li>Q2. Are three houses sufficient, or do people want to enter a price? (Tests A4.)</li>
-<li>Q3. Does the large monthly number stop people? Interviews in the room come first.</li>
+<li>Q3. Do people with a variable income need flexible amounts? Interviews come first.</li>
 </ul>
 <h3>Next improvement</h3>
 <p>Export the record as a one-page summary for a lender.</p>
-<h3>Terms</h3>
-<ul>
-<li><strong>Loan to value:</strong> the loan as a percentage of the house price.</li>
-<li><strong>Repayment:</strong> the monthly amount that pays the loan and the interest during the term.</li>
-<li><strong>Readiness:</strong> the months in the pot out of 12, as a percentage.</li>
-</ul>
 <h3>Test log</h3>
-<p>No outside test yet.</p>
+<p>No outside test yet. Simulated customer feedback is in <code>REVIEWS.md</code>.</p>
 </section>
 <h2 id="design-product">Design (Product)</h2>
 <section id="product-vision">
@@ -323,15 +325,15 @@ smaller house or a bigger deposit. Saving together is a later idea (see the road
 </tr>
 <tr>
 <td>4. About her</td>
-<td>Enters deposit, income, term, rate</td>
+<td>Enters deposit, income, rent, rate</td>
 <td>&quot;Nothing real is stored, fine&quot;</td>
 <td>Cautious</td>
 </tr>
 <tr>
 <td>5. Plan</td>
 <td>Sees £1,578 a month, 90% loan to value</td>
-<td>&quot;That is more than my rent&quot;</td>
-<td>Shocked, clear</td>
+<td>&quot;Only £478 more than rent&quot;</td>
+<td>Relieved</td>
 </tr>
 <tr>
 <td>6. Saver</td>
@@ -370,6 +372,22 @@ that payment&quot;, so the shock turns into a plan.</li>
 <li>Two minutes of form filling is too long on a phone: presets fill the fields for her.</li>
 <li>She does not trust the figures: every figure is labelled illustrative.</li>
 <li>A month goes by and she forgets: reminders are a later idea (see the roadmap).</li>
+</ul>
+<h4>Screens and their states</h4>
+<ul>
+<li><strong>Intro:</strong> first visit; returning saver (opens at their step).</li>
+<li><strong>Pick a house:</strong> one house always selected (the little cottage first).</li>
+<li><strong>About you:</strong> a zero or blank value counts as 0; rent above the repayment still practises £50.</li>
+<li><strong>Plan:</strong> within 4.5 times income (a tick and the highest price) or above it (a cross and the
+price that fits).</li>
+<li><strong>Saver:</strong> month 0 (no rewards yet), a broken streak, every reward won, twelve months done
+(Save and Skip stop, the button says &quot;Year complete&quot;), deposit goal reached.</li>
+</ul>
+<h4>UX measures</h4>
+<ul>
+<li>Time from intro to the saver: under two minutes.</li>
+<li>Drop-off at each of the three steps.</li>
+<li>Savers still saving at month three, the point where most habits fade.</li>
 </ul>
 </section>
 <section id="product-roadmap">
