@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All I Want for Christmas Is a House</title>
+<link rel="stylesheet" href="../theme/theme.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap bar">
+<a class="brand" href="../index.html">All I Want for Christmas Is a <span>House</span></a>
+<nav aria-label="Product">
+<a href="../index.html">Home</a>
+<span aria-current="page">Docs</span>
+<a href="../app/index.html">App</a>
+</nav>
+</div></header>
+<main class="wrap">
+<h1>All I Want for Christmas Is a House</h1>
+<details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a></li></ul></details>
+<section id="prd">
+<h2>Product requirements (PRD)</h2>
+<h3>User and problem</h3>
+<p>Priya is a made-up 29-year-old renting a flat, who dreams of buying a small house. She does not
+know what mortgage she could get, what she would repay each month, or whether she can keep up
+the payments. Banks see little proof she can, so she expects a poor rate and gives up before
+she starts. The bank is made up too: Fernhill Bank.</p>
+<h3>Outcome</h3>
+<p>Priya picks a dream house, sees the mortgage and monthly repayment it needs, and starts a
+Fernhill savings pot that saves that same monthly amount. Each month she saves earns festive
+rewards and builds a record that she can afford the mortgage. That record is the data that
+lets the bank offer her a lower-risk, better-rate mortgage, and the pot grows her deposit.</p>
+<h3>Assumptions to test</h3>
+<ul>
+<li>Practising the repayment before borrowing makes buying feel possible rather than distant.</li>
+<li>Small, regular rewards keep people saving longer than a plain savings account does.</li>
+<li>A saved record of repayments is credible evidence for a lower rate (a bank decision, so
+only illustrated here, never promised).</li>
+<li>People will enter their details if it takes under two minutes and nothing real is stored.</li>
+</ul>
+<h3>Main journey</h3>
+<ol>
+<li>Priya enters the dream house: a name and a price.</li>
+<li>She enters her details: deposit so far, yearly income, term in years, a sample rate.</li>
+<li>The app shows the loan, the loan to value and the monthly repayment, and whether the loan
+is within four and a half times her income.</li>
+<li>She starts a Christmas saver that saves that repayment amount each month.</li>
+<li>Each month she taps Save (or Skip): the pot grows, her streak grows and she earns festive
+rewards at one, three, six and twelve months in a row.</li>
+<li>A readiness view shows her year of proof and an illustrated rate with her record.</li>
+</ol>
+<h3>First release</h3>
+<ul>
+<li>In: the dream house and details form, because it starts the journey.</li>
+<li>In: the repayment calculator (standard repayment formula), because it shows the real cost.</li>
+<li>In: a practice savings pot with Save and Skip, a streak and festive rewards (gamification).</li>
+<li>In: a readiness view with an illustrated rate cut and the deposit built.</li>
+<li>Left out: real bank connections, real money, credit checks, accounts and sign-in. All figures
+are illustrative, the bank is fictional, and the app says it is not advice.</li>
+</ul>
+<h3>Checks</h3>
+<ol>
+<li>At phone width (375 px) every screen reads without sideways scrolling, and a wide screen
+uses the room.</li>
+<li>A 300,000 house with 30,000 deposit, a 25-year term and a 5% rate shows a loan of 270,000
+and a monthly repayment of 1,578.</li>
+<li>Tapping Save adds one month to the pot, extends the streak and can earn a reward.</li>
+<li>Skipping a month resets the streak, and the pot keeps what was saved.</li>
+<li>The readiness view shows the year of proof and an illustrated rate.</li>
+<li>From the landing page, the PRD and the app are each one tap away, and back again.</li>
+<li>Progress survives a reload on the same device.</li>
+</ol>
+<h3>Publishing</h3>
+<p>A static site on GitHub Pages from a public repository in the owner&#39;s own organisation. The
+app is one HTML file with no login for now. It costs nothing. All content is
+fictional and the app says it is not advice.</p>
+<h3>Next improvement</h3>
+<p>Let the saved record be exported as a one-page summary a real lender could review.</p>
+<h3>Test log</h3>
+<p>No outside test yet.</p>
+</section>
+<p class="actions">
+<a class="btn" href="../app/index.html">Open the app</a>
+</p>
+</main>
+<footer><div class="wrap">
+<p>A learning project. Fictional or public sample content only.</p>
+</div></footer>
+</body>
+</html>
