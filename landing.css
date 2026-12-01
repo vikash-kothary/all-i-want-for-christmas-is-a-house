@@ -13,7 +13,8 @@
 .hero-band .lead { max-width: 36rem; margin: 0 auto 1.75rem; }
 .hero-band .actions, .closing .actions { justify-content: center; text-align: center; }
 .tab { display: flex; flex-direction: column; justify-content: flex-start; }
-.tabs { display: flex; border-bottom: 1px solid var(--line); margin-top: 2rem; }
+.win-title { text-align: center; margin: 2.5rem 0 0; font-size: 1.5rem; }
+.tabs { display: flex; border-bottom: 1px solid var(--line); margin-top: 1rem; }
 .tab {
   flex: 1; background: none; border: none; border-bottom: 3px solid transparent; font: inherit;
   color: var(--muted); text-align: left; padding: .8rem .6rem; cursor: pointer;
