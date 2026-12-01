@@ -20,88 +20,96 @@
 <details class="toc" open><summary>Contents</summary><ul><li><a href="#prd">PRD</a></li><li><a href="#design-product">Design (Product)</a><ul><li><a href="#product-vision">Product Vision</a></li><li><a href="#competitor-analysis">Competitor Analysis</a></li><li><a href="#personas">Personas</a></li><li><a href="#user-journeys">User Journeys</a></li><li><a href="#product-roadmap">Product Roadmap</a></li></ul></li><li><a href="#design-architecture">Design (Architecture)</a><ul><li><a href="#data-architecture">Data Architecture</a></li><li><a href="#application-architecture">Application Architecture</a></li><li><a href="#technology-architecture">Technology Architecture</a></li><li><a href="#architectural-options">Architectural Options</a></li></ul></li></ul></details>
 <section id="prd">
 <h2>Product requirements (PRD)</h2>
+<p><img src="../gingerbread.svg" alt="A gingerbread house with all four rewards"></p>
 <p><strong>At a glance:</strong> 1 main persona · 6 user stories · 13 acceptance criteria · 0 outside tests yet</p>
+<p>The text uses ASD-STE100 Simplified Technical English.</p>
 <h3>Overview</h3>
-<p>Priya, a made-up 29-year-old renter, wants a small house but does not know what she would repay
-each month or whether she could keep it up, and a lender has no proof she can. Gingerbread
-House shows her the monthly repayment for a house she picks, then has her save that amount every
-month. Her deposit grows, her house gains decorations, and a year of saving becomes a record a
-lender could weigh. The bank, L Bank, is fictional and not connected to any real bank.</p>
+<p>Priya is a renter. She is 29 years old. She is not a real person. She wants to buy a small
+house. She does not know the monthly cost of a mortgage. She does not know if she can pay it
+each month. A lender has no proof that she can pay it.</p>
+<p>Gingerbread House shows the monthly repayment for a house that she selects. Then she puts that
+amount into a pot each month. Her deposit increases. Her house gets decorations. After one year,
+she has a record that a lender can examine.</p>
+<p>The bank in the app is L Bank. L Bank is not real. It has no connection to a real bank.</p>
 <h3>Scope</h3>
 <ul>
-<li>In: three preset houses, an &quot;about you&quot; form, the plan (loan, loan to value, repayment and
-the 4.5 times income check), and the saver (Save and Skip, streak, advent calendar, rewards,
-a 15% deposit goal and an illustrated readiness score and rate). Progress stays on the device.</li>
-<li>Out: real money, bank connections, credit checks, accounts, sign-in and real rates. Every
-figure is illustrative and the app says it is not advice.</li>
+<li>In scope: three houses, an &quot;About you&quot; form and a plan. The plan shows the loan, the loan to
+value, the monthly repayment and the 4.5 times income check.</li>
+<li>In scope: a saver with Save, Skip, a streak, an advent calendar and four rewards.</li>
+<li>In scope: a deposit goal of 15% and a readiness score with an example rate.</li>
+<li>In scope: the app keeps the progress on the device.</li>
+<li>Out of scope: real money, bank connections, credit checks, accounts, sign-in and real rates.</li>
+<li>All figures are examples. The app tells the user that it does not give advice.</li>
 </ul>
 <h3>Assumptions to test</h3>
 <ul>
-<li>A1. Practising the repayment before borrowing makes buying feel possible rather than distant.</li>
-<li>A2. Small, regular rewards keep people saving longer than a plain savings account does.</li>
-<li>A3. A saved record of repayments is credible evidence for a lower rate (a lender&#39;s decision,
-so only illustrated here).</li>
-<li>A4. People will enter their details if it takes under two minutes and nothing real is stored.</li>
+<li>A1. A monthly practice payment makes a house purchase feel possible.</li>
+<li>A2. Small, regular rewards make people save for longer than a usual savings account.</li>
+<li>A3. A record of monthly payments is good evidence for a lower rate. Only a lender can make
+this decision. The app shows an example rate only.</li>
+<li>A4. People enter their data if the form takes less than two minutes.</li>
 </ul>
 <h3>User stories and acceptance criteria</h3>
-<p><strong>US-1. Pick a house.</strong> As a renter, I want to choose a house like the one I dream of, so that
-the numbers feel like mine.</p>
+<p><strong>US-1. Select a house.</strong> As a renter, I want to select a house that is like my dream house.
+Then the numbers are about my house.</p>
 <ul>
-<li>AC-1.1 Given the app, when I tap Find my house, then I see three houses, each with a price
-and a sample deposit, and the little cottage is chosen.</li>
+<li>AC-1.1 Given the app, when I push Find my house, then three houses show. Each house has a
+price and an example deposit. The app selects the little cottage first.</li>
 </ul>
-<p><strong>US-2. Tell it about me.</strong> As a renter, I want to enter my deposit, income, term and rate, so
-that the plan fits me.</p>
+<p><strong>US-2. Give my data.</strong> As a renter, I want to enter my deposit, income, term and rate. Then the
+plan is correct for me.</p>
 <ul>
-<li>AC-2.1 Given the form, when I change a field, then the plan uses the new value.</li>
-<li>AC-2.2 Given each field, then it says what it is for and what a typical value is.</li>
+<li>AC-2.1 Given the form, when I change a value, then the plan uses the new value.</li>
+<li>AC-2.2 Given each field, then a hint tells the purpose of the field and a usual value.</li>
 </ul>
-<p><strong>US-3. See the monthly cost.</strong> As a renter, I want to see what I would repay each month, so
-that I know the real cost.</p>
+<p><strong>US-3. See the monthly cost.</strong> As a renter, I want to see my monthly repayment. Then I know the
+real cost.</p>
 <ul>
-<li>AC-3.1 Given a £300,000 house, a £30,000 deposit, 25 years and 5%, when I see the plan, then
-it shows a £270,000 loan, 90% loan to value and £1,578 a month.</li>
-<li>AC-3.2 Given any plan, then it says whether the loan is within 4.5 times my income.</li>
+<li>AC-3.1 Given a £300,000 house, a £30,000 deposit, 25 years and 5%, when the plan shows, then
+the loan is £270,000. The loan to value is 90%. The repayment is £1,578 each month.</li>
+<li>AC-3.2 Given a plan, then the app tells me if the loan is less than 4.5 times my income.</li>
 </ul>
-<p><strong>US-4. Practise the payment.</strong> As a saver, I want to save the repayment each month, so that my
-deposit grows and I prove I can pay.</p>
+<p><strong>US-4. Practise the payment.</strong> As a saver, I want to put the repayment into a pot each month.
+Then my deposit increases and I show that I can pay.</p>
 <ul>
-<li>AC-4.1 Given the saver, when I tap Save, then one month is added, the pot grows by the
-repayment and the streak goes up by one.</li>
-<li>AC-4.2 Given a streak, when I tap Skip, then the streak resets and the pot keeps what was saved.</li>
-<li>AC-4.3 Given twelve months recorded, then Save and Skip are turned off.</li>
+<li>AC-4.1 Given the saver, when I push Save, then the app adds one month. The pot increases by
+the repayment. The streak increases by one.</li>
+<li>AC-4.2 Given a streak, when I push Skip, then the streak goes to zero. The pot does not change.</li>
+<li>AC-4.3 Given twelve months, then the app stops Save and Skip.</li>
 </ul>
-<p><strong>US-5. Be rewarded.</strong> As a saver, I want festive rewards as I go, so that I keep saving.</p>
+<p><strong>US-5. Get rewards.</strong> As a saver, I want rewards. Then I continue to save.</p>
 <ul>
-<li>AC-5.1 Given 1, 3, 6 and 12 months in a row, then I win fairy lights, snow on the roof, a
-wreath, and a star and tree, and each one appears on my house.</li>
-<li>AC-5.2 Given the saver, then it names the next reward and how many months it needs.</li>
+<li>AC-5.1 Given 1, 3, 6 and 12 months in sequence, then I get lights, snow, a wreath, and a star
+with a tree. Each reward shows on my house.</li>
+<li>AC-5.2 Given the saver, then the app shows the next reward and the months that it needs.</li>
 </ul>
-<p><strong>US-6. See I am ready.</strong> As a saver, I want to see how close I am to a better rate, so that I
-know when to talk to a lender.</p>
+<p><strong>US-6. Know when I am ready.</strong> As a saver, I want to see my readiness for a better rate. Then I
+know when to speak to a lender.</p>
 <ul>
-<li>AC-6.1 Given months saved, then a readiness score (months out of 12) and an illustrated rate
-are shown, labelled &quot;an illustration, not an offer&quot;.</li>
-<li>AC-6.2 Given a reload on the same device, then the saver opens where I left it.</li>
-<li>AC-6.3 Given the landing page, the PRD or the app, then the other two are one tap away.</li>
+<li>AC-6.1 Given months in the pot, then the app shows a readiness score and an example rate. The
+score is the months out of 12. The text says &quot;an illustration, not an offer&quot;.</li>
+<li>AC-6.2 Given a reload on the same device, then the saver opens at the same step.</li>
+<li>AC-6.3 Given the landing page, the PRD or the app, then the other two are one push away.</li>
 </ul>
 <h3>Definition of done</h3>
-<p>Every acceptance criterion passes at 375 px and on a wide screen. Every screen&#39;s rating in
-<code>RATINGS.md</code> is no lower than before. The site is one static GitHub Pages site with no login,
-at no cost.</p>
+<ul>
+<li>All acceptance criteria pass at 375 px and on a wide screen.</li>
+<li>No screen rating in <code>RATINGS.md</code> decreases.</li>
+<li>The site is one static GitHub Pages site, with no login and no cost.</li>
+</ul>
 <h3>Open questions</h3>
 <ul>
-<li>Q1. Would a lender accept a year of practice saving as evidence? (Tests A3.)</li>
-<li>Q2. Do three presets suffice, or do people need their own price? (Tests A4.)</li>
-<li>Q3. Does the big monthly number put people off? Interviews in the room come first.</li>
+<li>Q1. Does a lender accept one year of practice payments as evidence? (Tests A3.)</li>
+<li>Q2. Are three houses sufficient, or do people want to enter a price? (Tests A4.)</li>
+<li>Q3. Does the large monthly number stop people? Interviews in the room come first.</li>
 </ul>
 <h3>Next improvement</h3>
-<p>Export the saved record as a one-page summary a lender could review.</p>
+<p>Export the record as a one-page summary for a lender.</p>
 <h3>Terms</h3>
 <ul>
-<li><strong>Loan to value:</strong> the loan as a share of the house price.</li>
-<li><strong>Repayment:</strong> the monthly amount that pays off the loan and interest over the term.</li>
-<li><strong>Readiness:</strong> months saved out of twelve, shown as a percentage.</li>
+<li><strong>Loan to value:</strong> the loan as a percentage of the house price.</li>
+<li><strong>Repayment:</strong> the monthly amount that pays the loan and the interest during the term.</li>
+<li><strong>Readiness:</strong> the months in the pot out of 12, as a percentage.</li>
 </ul>
 <h3>Test log</h3>
 <p>No outside test yet.</p>

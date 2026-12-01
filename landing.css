@@ -7,6 +7,7 @@
   display: inline-block; border: 1px solid var(--accent); color: var(--accent);
   border-radius: 2rem; padding: .3rem .9rem; font-size: .8rem; margin-bottom: 1rem;
 }
+.hero-art { display: block; width: 100%; max-width: 15rem; height: auto; margin: 0 auto 1rem; }
 .hero-band h1 { max-width: 46rem; margin: 0 auto 1rem; line-height: 1.15; }
 .hero-band h1 span { display: block; color: var(--accent); }
 .hero-band .lead { max-width: 36rem; margin: 0 auto 1.75rem; }
