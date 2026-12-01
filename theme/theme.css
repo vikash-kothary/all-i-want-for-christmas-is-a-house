@@ -69,3 +69,10 @@ img { max-width: 100%; height: auto; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem;
   padding: 2rem 0 3rem; }
 @media (prefers-reduced-motion: reduce) { .btn:hover { transform: none; } }
+/* A PRD paragraph that opens in bold (a user story, or the summary) is a card, with its list. */
+#prd p:has(> strong:first-child) {
+  background: var(--surface); border-left: 4px solid var(--festive); margin: 1.5rem 0 0;
+  padding: .8rem 1rem; border-radius: 0 var(--radius) 0 0; }
+#prd p:has(> strong:first-child) + ul {
+  background: var(--surface); border-left: 4px solid var(--festive); margin: 0 0 1.5rem;
+  padding: .2rem 1rem .8rem 2.2rem; border-radius: 0 0 var(--radius) 0; }
