@@ -63,7 +63,7 @@ input { font: inherit; width: 100%; max-width: 24rem; padding: .7rem 1.1rem; col
 section { margin-top: 1.5rem; }
 code, pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .92em; }
 pre { overflow-x: auto; background: var(--surface); padding: 1rem; border-radius: var(--radius); }
-table { border-collapse: collapse; }
+table { border-collapse: collapse; display: block; max-width: 100%; overflow-x: auto; }
 th, td { border: 1px solid var(--line); padding: .4rem .7rem; text-align: left; }
 img { max-width: 100%; height: auto; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem;
